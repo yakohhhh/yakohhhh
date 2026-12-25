@@ -1,0 +1,70 @@
+# Everything written on the card. Edit it, push, and GitHub redraws the card.
+# Keep "label + value" under 50 characters per row so the dots have room.
+
+user    = "yakohhhh"
+name    = "Ayman Mazroui"
+command = "$ xxd -r -p ayman.hex"
+
+# Same code as the portfolio: [square brackets] = Build, *asterisks* = Break
+motto = "I [build] solid applications, then I try to *break* them."
+about = [
+  "EPITECH Strasbourg, class of 2028.",
+  "Open to apprenticeships and internships.",
+]
+
+# Names that appear on your own commits. Bots and teammates are not counted.
+authors = ["yakohhhh", "Ayman", "Ayman Mazroui"]
+
+[[section]]
+title = "Build"
+color = "build"
+rows = [
+  ["now", "Full-stack developer, Secta"],
+  ["languages", "TypeScript, Python, Rust"],
+  ["stack", "NestJS, React, Next.js, PostgreSQL"],
+  ["shipped", "SkillFang, 100 cyber defense skills"],
+]
+
+[[section]]
+title = "Break"
+color = "break"
+rows = [
+  ["toolkit", "Burp Suite, Nmap, SQLMap, Hydra"],
+  ["tryhackme", "Top 2%, Junior Penetration Tester"],
+  ["before", "Infosec intern, Council of Europe"],
+]
+
+[[section]]
+title = "Secure"
+color = "secure"
+rows = [
+  ["now", "SOC automation intern, Athéo Ingénierie"],
+  ["toolkit", "Cortex XSOAR, Splunk, Wazuh, Zeek"],
+  ["public code", "Portcullis, Latent, SOAR playbooks"],
+]
+
+# Buttons under the card
+[[link]]
+file = "portfolio"
+text = "aymanmazroui.dev"
+url  = "https://aymanmazroui.dev"
+
+[[link]]
+file = "skillfang"
+text = "skillfang.com"
+url  = "https://skillfang.com"
+
+[[link]]
+file = "linkedin"
+text = "LinkedIn"
+url  = "https://www.linkedin.com/in/ayman-mazroui-1b13ab2b6/"
+
+[[link]]
+file = "tryhackme"
+text = "TryHackMe"
+url  = "https://tryhackme.com/p/aymanepitech"
+
+[[link]]
+file = "email"
+text = "Email"
+url  = "mailto:aymanmazroui@proton.me"

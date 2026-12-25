@@ -1,0 +1,73 @@
+Build. Break. Secure.
+
+You just decoded my face. That's the kind of curiosity I like to work with.
+
+I'm Ayman Mazroui, DevSecOps developer and cybersecurity student in
+Strasbourg, France. I build solid applications, then I try to break them.
+
+I'm a full-stack developer by day and a cybersecurity enthusiast around the
+clock. I love building solid products, from NestJS backends to React and
+Ionic interfaces, without ever losing sight of security.
+
+My time at the Council of Europe, within the Information Security team,
+taught me to think like an attacker in order to defend better: vulnerability
+analysis, risk management and compliance. Today I automate detection and
+incident response as an intern at Atheo Ingenierie, and I build the software
+behind vehicle inspections at Secta. Between projects, I train on CTF
+challenges and pentest labs.
+
+
+BUILD  SkillFang
+100 cyber defense skills for Claude, Mistral and any MCP assistant. Each one
+masks your client's name on your machine before the assistant reads a file,
+then puts it back in the deliverable.
+https://skillfang.com
+
+BUILD  Prestige Bottles
+Wine cellar valuation built only on sales that actually closed: a price
+range, a confidence score, and "insufficient data" below 3 comparable sales.
+EPITECH project, team of 6. I set up the CI/CD, the CSP, the accounts and the
+brute-force protection, and I own the sourced data pipeline.
+https://prestige-bottles.vercel.app
+
+BREAK  Portcullis
+A security auditor for self-hosted infrastructure. It cross-checks your
+docker-compose files against the reverse proxy config to work out what each
+service really exposes: internal, LAN or Internet. You get a report graded
+from A to F, with the fixes as patches. It runs 100% locally by default.
+https://github.com/yakohhhh/portcullis
+
+SECURE  Latent
+A DFIR tool in Rust that aims to rebuild the event logs an attacker wiped.
+Disk images are opened read-only and verified by hash, then scanned in
+parallel to carve out what is left of the EVTX records.
+https://github.com/yakohhhh/Latent-DFIR
+
+SECURE  playbook-soar
+Cortex XSOAR playbooks versioned as YAML: phishing triage, IP blocking,
+malware response, MFA fatigue, impossible travel. Each one is documented and
+validated against the demisto-sdk playbook schema.
+https://github.com/yakohhhh/playbook-soar
+
+
+How does this work? Every pair of characters in the portrait is one byte of
+this text. The light comes from one photo, the characters from this message. A
+small Python script puts them together, and a GitHub Action checks for new
+numbers every night.
+
+On the bench: Burp Suite, Nmap, SQLMap, Hydra, Wireshark, Zeek, Snort,
+Wazuh, Splunk, Cortex XSOAR, OWASP Top 10, MITRE ATT&CK.
+In the editor: TypeScript, React, Next.js, NestJS, Ionic, PostgreSQL, Python,
+Rust, Docker, Cloudflare Workers, MCP, CI/CD.
+On TryHackMe: Junior Penetration Tester, SOC Level 1, top 2% of players.
+https://tryhackme.com/p/aymanepitech
+
+I speak French, Arabic, English and some German.
+Away from the keyboard, you'll find me lifting weights.
+I'm open to apprenticeships and internships.
+
+If you read all the way here, we should talk.
+https://aymanmazroui.dev
+aymanmazroui@proton.me
+
+flag{y0u_r3ad_my_f4ce}

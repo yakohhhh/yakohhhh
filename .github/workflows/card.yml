@@ -1,0 +1,48 @@
+# Redraws the profile card with fresh numbers.
+# - standard library only: nothing to install, no third-party action
+# - the job gets contents:write and nothing else, checkout keeps no credentials
+# - logs are public, so the script never prints a repository name
+name: Card
+
+on:
+  schedule:
+    - cron: "23 4 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["card/**", ".github/workflows/card.yml"]
+
+permissions: {}
+
+concurrency:
+  group: card
+  cancel-in-progress: false
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write # push the redrawn card
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Draw the card
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          # Optional: a read-only token adds private repositories to the totals
+          STATS_TOKEN: ${{ secrets.STATS_TOKEN }}
+        run: python3 card/build.py --stats
+
+      - name: Publish it if something changed
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          git add card.svg card-mobile.svg links card/stats.json
+          git diff --cached --quiet && exit 0
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit --quiet -m "Redraw the card"
+          git push --quiet "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "HEAD:${GITHUB_REF_NAME}"
