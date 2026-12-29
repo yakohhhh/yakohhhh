@@ -176,9 +176,9 @@
 <text class="on " x="24" y="1197" style="animation-delay:2.6s"><tspan fill="#8a8a93">public repos</tspan></text>
 <text class="on " x="148.8" y="1197" style="animation-delay:2.6s">7</text>
 <text class="on " x="24" y="1222" style="animation-delay:2.65s"><tspan fill="#8a8a93">commits</tspan></text>
-<text class="on " x="148.8" y="1222" style="animation-delay:2.65s">285</text>
+<text class="on " x="148.8" y="1222" style="animation-delay:2.65s">288</text>
 <text class="on " x="24" y="1247" style="animation-delay:2.69s"><tspan fill="#8a8a93">code lines</tspan></text>
-<text class="on " x="148.8" y="1247" style="animation-delay:2.69s">168,668</text>
+<text class="on " x="148.8" y="1247" style="animation-delay:2.69s">168,629</text>
 <g class="bm"><rect y="-90" width="480" height="90" fill="url(#by)"/><rect y="-1" width="480" height="2" fill="url(#bx)"/><rect y="-.5" width="480" height="1" fill="#fff" fill-opacity=".7"/></g>
 </g>
 <rect x=".5" y=".5" width="479" height="1276" rx="9.5" fill="none" stroke="#2c2c31"/>

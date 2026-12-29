@@ -183,8 +183,8 @@
 <text class="on " x="498" y="509.5" textLength="469.8" style="animation-delay:2.32s"><tspan fill="#c59bff">public code</tspan><tspan fill="#a35bff" fill-opacity=".5"> ....... </tspan>Portcullis, Latent, SOAR playbooks</text>
 <g class="on" style="animation-delay:2.46s"><text class="hd" x="498" y="547.5" style="fill:#d9d9de">GitHub</text><path d="M574 542H967.8" stroke="#5c5c66" stroke-opacity=".45"/></g>
 <text class="on " x="498" y="570.5" textLength="217.5" style="animation-delay:2.55s"><tspan fill="#8a8a93">public repos</tspan><tspan fill="#5c5c66" fill-opacity=".5"> .......... </tspan>7</text>
-<text class="on " x="750.3" y="570.5" textLength="217.5" style="animation-delay:2.55s"><tspan fill="#8a8a93">commits</tspan><tspan fill="#5c5c66" fill-opacity=".5"> ............. </tspan>285</text>
-<text class="on " x="498" y="591" style="animation-delay:2.63s"><tspan fill="#8a8a93">lines of code</tspan><tspan fill="#5c5c66" fill-opacity=".5"> .............. </tspan>168,668<tspan fill="#7dadff" dx="17.4">+181,631</tspan> <tspan fill="#ff8b9c">−12,963</tspan></text>
+<text class="on " x="750.3" y="570.5" textLength="217.5" style="animation-delay:2.55s"><tspan fill="#8a8a93">commits</tspan><tspan fill="#5c5c66" fill-opacity=".5"> ............. </tspan>288</text>
+<text class="on " x="498" y="591" style="animation-delay:2.63s"><tspan fill="#8a8a93">lines of code</tspan><tspan fill="#5c5c66" fill-opacity=".5"> .............. </tspan>168,629<tspan fill="#7dadff" dx="17.4">+181,780</tspan> <tspan fill="#ff8b9c">−13,151</tspan></text>
 <g class="bm"><rect y="-90" width="1000" height="90" fill="url(#by)"/><rect y="-1" width="1000" height="2" fill="url(#bx)"/><rect y="-.5" width="1000" height="1" fill="#fff" fill-opacity=".7"/></g>
 </g>
 <rect x=".5" y=".5" width="999" height="621" rx="9.5" fill="none" stroke="#2c2c31"/>
